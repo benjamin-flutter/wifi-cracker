@@ -1,0 +1,5 @@
+pywifi
+comtypes
+pandas
+scapy
+pathlib
